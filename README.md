@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm a Developer 👋
 
-<!--
-**Varex88/Varex88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Developer passionate about building software, websites, bots, and Minecraft plugins.
 
-Here are some ideas to get you started:
+### 🚀 What I Work With
+- Web Development
+- JavaScript
+- Java
+- Discord Bot Development
+- Minecraft Plugin Development
+- AI & Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- Git & GitHub
+- VS Code
+- Node.js
+- HTML & CSS
+
+### 📂 Featured Projects
+- **VENTRA** — Digital services and web development.
+- **DevYard** — Developer community and digital products.
+- **Minecraft Plugins** — Custom plugins and server tools.
+
+### 📫 Connect With Me
+- GitHub: You're already here!
+
+---
+
+*Always learning. Always building.*
