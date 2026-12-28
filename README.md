@@ -1,4 +1,4 @@
-# Hey, I'm a Developer 👋
+# Hey, I'm a 𝑽𝒂𝒓𝒆𝒙 👋
 
 💻 Developer passionate about building software, websites, bots, and Minecraft plugins.
 
