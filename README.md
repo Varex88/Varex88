@@ -16,14 +16,15 @@
 - Node.js
 - HTML & CSS
 
-### 📂 Featured Projects
-- **VENTRA** — Digital services and web development.
-- **DevYard** — Developer community and digital products.
-- **Minecraft Plugins** — Custom plugins and server tools.
+## 📂 Featured Projects
+- 🎮 **[CrystalChatGames](https://github.com/Varex88/CrystalChatGames-showcase)**: chat mini-games plugin for Paper 1.21
+- 🤖 **[DevYard Bot](https://github.com/Varex88/DevYard-Bot-showcase)**: tickets, applications and welcome messages
+- 🌐 **[VENTRA](https://github.com/Varex88/Ventra-showcase)**: agency website with demos and a client portal
 
-### 📫 Connect With Me
-- GitHub: You're already here!
-
+## 📫 Connect With Me
+Open to commissions and collaborations.
+- 🔗 [Portfolio](https://varex-portfolio.pages.dev/#projects)
+- 💬 [DevYard Discord](https://discord.gg/gs4zBXeRu)
 ---
 
 *Always learning. Always building.*
